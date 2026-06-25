@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AuthFlow - Student Authentication Portal</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container" id="container">
+
+    <!-- Mobile Switch -->
+    <div class="mobile-switch">
+        <div class="switch-bg" id="switchBg"></div>
+
+        <button class="switch-btn active" id="mobileLoginBtn">
+            Sign In
+        </button>
+
+        <button class="switch-btn" id="mobileRegisterBtn">
+            Sign Up
+        </button>
+    </div>
+
+    <!-- Sign In -->
+    <div class="form-box sign-in">
+
+        <form id="loginForm">
+
+            <h1>Sign In</h1>
+
+            <p class="subtitle">
+                Welcome back! Please login to continue.
+            </p>
+
+            <div class="input-group">
+                <input
+                    type="email"
+                    id="loginEmail"
+                    placeholder="Email Address"
+                    required
+                >
+                <i class="fa-solid fa-envelope"></i>
+            </div>
+
+            <div class="input-group">
+                <input
+                    type="password"
+                    id="loginPassword"
+                    placeholder="Password"
+                    required
+                >
+
+                <i
+                    class="fa-solid fa-eye-slash password-toggle"
+                    onclick="togglePassword('loginPassword',this)">
+                </i>
+            </div>
+
+            <div class="form-links">
+                <a href="#" id="forgotPassword">
+                    Forgot Password?
+                </a>
+            </div>
+
+            <button type="submit" class="btn" id="loginBtn">
+                Sign In
+            </button>
+
+            <div class="message" id="loginMessage"></div>
+
+            <p class="social-title">
+                Continue with
+            </p>
+
+            <div class="social-icons">
+
+                <a href="#" class="social-btn" data-provider="Google">
+                    <i class="fa-brands fa-google"></i>
+                </a>
+
+                <a href="#" class="social-btn" data-provider="GitHub">
+                    <i class="fa-brands fa-github"></i>
+                </a>
+
+                <a href="#" class="social-btn" data-provider="LinkedIn">
+                    <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+
+            </div>
+
+        </form>
+
+    </div>
+
+    <!-- Sign Up -->
+    <div class="form-box sign-up">
+
+        <form id="registerForm">
+
+            <h1>Create Account</h1>
+
+            <p class="subtitle">
+                Create your account to get started.
+            </p>
+
+            <div class="input-group">
+                <input
+                    type="text"
+                    id="registerName"
+                    placeholder="Full Name"
+                    minlength="3"
+                    required
+                >
+                <i class="fa-solid fa-user"></i>
+            </div>
+
+            <div class="input-group">
+                <input
+                    type="email"
+                    id="registerEmail"
+                    placeholder="Email Address"
+                    required
+                >
+                <i class="fa-solid fa-envelope"></i>
+            </div>
+
+            <div class="input-group">
+                <input
+                    type="password"
+                    id="registerPassword"
+                    placeholder="Create Password"
+                    minlength="6"
+                    required
+                >
+
+                <i
+                    class="fa-solid fa-eye-slash password-toggle"
+                    onclick="togglePassword('registerPassword',this)">
+                </i>
+            </div>
+
+            <div class="input-group">
+                <input
+                    type="password"
+                    id="confirmPassword"
+                    placeholder="Confirm Password"
+                    minlength="6"
+                    required
+                >
+
+                <i
+                    class="fa-solid fa-eye-slash password-toggle"
+                    onclick="togglePassword('confirmPassword',this)">
+                </i>
+            </div>
+
+            <div class="terms-box">
+
+                <label>
+
+                    <input type="checkbox" id="terms" required>
+
+                    <span>
+                        I agree to the Terms & Conditions
+                    </span>
+
+                </label>
+
+            </div>
+
+            <button type="submit" class="btn" id="registerBtn">
+                Create Account
+            </button>
+
+            <div class="message" id="registerMessage"></div>
+
+            <p class="social-title">
+    Continue with
+</p>
+
+<div class="social-icons">
+
+    <a href="#" class="social-btn" data-provider="Google">
+        <i class="fa-brands fa-google"></i>
+    </a>
+
+    <a href="#" class="social-btn" data-provider="GitHub">
+        <i class="fa-brands fa-github"></i>
+    </a>
+
+    <a href="#" class="social-btn" data-provider="LinkedIn">
+        <i class="fa-brands fa-linkedin-in"></i>
+    </a>
+
+</div>
+
+        </form>
+
+    </div>
+
+    <!-- Side Panel -->
+    <div class="toggle-box">
+
+        <div class="toggle-panel left-panel">
+
+            <h1>Hello Again!</h1>
+
+            <p>
+                Already have an account?
+            </p>
+
+            <button class="btn ghost-btn" id="desktopLoginBtn">
+                Sign In
+            </button>
+
+        </div>
+
+        <div class="toggle-panel right-panel">
+
+            <h1>Welcome!</h1>
+
+            <p>
+                Create an account and explore AuthFlow.
+            </p>
+
+            <button class="btn ghost-btn" id="desktopRegisterBtn">
+                Sign Up
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
